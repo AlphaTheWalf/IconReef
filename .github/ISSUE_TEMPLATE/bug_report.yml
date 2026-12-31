@@ -1,0 +1,30 @@
+name: Bug or confusing behavior
+description: Report a GameShelf problem or a mistake in the guide.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Please hide private details in screenshots, such as names on your desktop. You can also email me at AlphaTheWalf@gmail.com.
+  - type: input
+    id: version
+    attributes:
+      label: GameShelf version, if known
+      placeholder: "For example: 0.9.1"
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do?
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Anything else that helps?
+      description: "For example: your monitors and their scale, or what's in errors.log in the .gameshelf folder of your user folder. It can contain your user name."
