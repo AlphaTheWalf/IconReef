@@ -1,5 +1,5 @@
 name: Bug or confusing behavior
-description: Report a GameShelf problem or a mistake in the guide.
+description: Report an IconReef problem or a mistake in the guide.
 title: "[Bug]: "
 body:
   - type: markdown
@@ -9,8 +9,8 @@ body:
   - type: input
     id: version
     attributes:
-      label: GameShelf version, if known
-      placeholder: "For example: 0.9.1"
+      label: IconReef version, if known
+      placeholder: "For example: 0.10.0"
   - type: textarea
     id: steps
     attributes:
@@ -27,4 +27,4 @@ body:
     id: context
     attributes:
       label: Anything else that helps?
-      description: "For example: your monitors and their scale, or what's in errors.log in the .gameshelf folder of your user folder. It can contain your user name."
+      description: "In IconReef, choose Settings > Copy details for a bug report, and paste them here. If it doesn't start: what's in errors.log in the .iconreef folder of your user folder. That can contain your user name."

@@ -1,28 +1,27 @@
-# GameShelf
+# IconReef
 
-GameShelf sorts your Windows desktop icons into zones you draw yourself. Fill them with your games, your apps or a Steam collection, and it finds everything, makes the shortcuts and lines them up.
+IconReef sorts your Windows desktop icons into zones you draw yourself. Fill them with your games, your apps or a Steam collection, and it finds everything, makes the shortcuts and lines them up.
 
-There's no overlay. They're normal Windows shortcuts, so they stay right where they are when GameShelf is closed.
+There's no overlay. They're normal Windows shortcuts, so they stay right where they are when IconReef is closed.
 
 ![Zones for games, launchers and apps on a desktop grid](images/zones.png)
 
-**[Download GameShelf](https://github.com/AlphaTheWalf/GameShelf/releases/latest/download/GameShelf-Setup.exe)** for Windows 11 (x64). You don't need administrator rights.
+**[Download IconReef](https://github.com/AlphaTheWalf/IconReef/releases/latest/download/IconReef-Setup.exe)** for Windows 10 and 11 (64-bit). I've only tried it on Windows 11 so far, so let me know how it goes on 10. You don't need administrator rights.
 
 I haven't signed the setup, so Windows may say it doesn't know the publisher. Choose **More info**, then **Run anyway**.
 
-## What can it do?
+## Getting started
 
-- **Sort everything at once:** **Sort all apps** makes a zone for each category, like games, chat and office.
-- **Use your Steam collections**, including dynamic ones, or show what you played recently.
-- **Lay it out your way:** resize, merge or freeze zones, drag icons around, and lock the ones that shouldn't move.
-- **Work around your icons:** zones can wrap around things like the Recycle Bin.
-- **Handle several monitors**, each with its own resolution and scale.
-- **Go back:** you can put your desktop back the way it was at any time.
+Press **Sort all apps** and you get a zone for each kind of app: games, chat, office and so on. Or drag across the grid to draw your own. After that you can resize and merge zones, drag icons around, and lock the ones that shouldn't move. Your desktop doesn't change until you press **Apply**, and you can always put it back the way it was.
 
-The [guide](GUIDE.md) explains all of it. New versions are in the [updates](CHANGELOG.md), and GameShelf tells you when there is one.
+Zones can show your Steam collections too, dynamic ones included, or just what you played last. They can wrap around icons you want to keep in place, like the Recycle Bin. If you have more than one monitor, each can have its own zones, and it's fine if they differ in size or scale.
+
+Everything else is in the [guide](GUIDE.md), and the [update notes](CHANGELOG.md) say what changed in each version.
 
 ## Help and feedback
 
-GameShelf is still new, so tell me if something looks wrong on your PC. [Open an issue](https://github.com/AlphaTheWalf/GameShelf/issues/new/choose), or contact me (**AlphaTheWalf**) in Discord or [by email](mailto:AlphaTheWalf@gmail.com).
+IconReef is still new, so tell me if something looks wrong on your PC. [Open an issue](https://github.com/AlphaTheWalf/IconReef/issues/new/choose), or contact me (**AlphaTheWalf**) in Discord or [by email](mailto:AlphaTheWalf@gmail.com).
 
-GameShelf is not affiliated with Valve or Steam.
+It's free. If you like it, you can [tip me on Ko-fi](https://ko-fi.com/alphathewalf).
+
+IconReef is not affiliated with Valve or Steam.

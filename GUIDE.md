@@ -1,10 +1,10 @@
-# Using GameShelf
+# Using IconReef
 
 [Back to the start](README.md)
 
 ## Installing and updating
 
-[GameShelf-Setup.exe](https://github.com/AlphaTheWalf/GameShelf/releases/latest/download/GameShelf-Setup.exe) has everything in it. The [small setup](https://github.com/AlphaTheWalf/GameShelf/releases/latest/download/GameShelf-Setup-small.exe) needs Microsoft's .NET 10 Desktop Runtime, and links to it if it's missing.
+[IconReef-Setup.exe](https://github.com/AlphaTheWalf/IconReef/releases/latest/download/IconReef-Setup.exe) has everything in it. The [small setup](https://github.com/AlphaTheWalf/IconReef/releases/latest/download/IconReef-Setup-small.exe) needs Microsoft's .NET 10 Desktop Runtime, and links to it if it's missing.
 
 When there's a new version, choose **Update** in the tray menu or in the bar. Your zones stay as they are.
 
@@ -12,10 +12,10 @@ To uninstall, use **Settings** > **Apps** > **Installed apps** in Windows. It as
 
 ## Making zones
 
-Start GameShelf, or double-click its tray icon. The desktop doesn't change until you choose **Apply**.
+Start IconReef, or double-click its tray icon. The desktop doesn't change until you choose **Apply**.
 
 - **Sort all apps** makes a zone for each category. If they don't all fit, make your desktop icons smaller: hold Ctrl and scroll on the desktop. The same zones then hold more.
-- **Sort** lists your apps by category and your Steam collections. Tick what should have a zone.
+- **Categories** lists the kinds of apps you have and your Steam collections. Tick what should have a zone.
 - Or drag across empty squares to draw a zone. Drawn around icons, it starts with those.
 - Drag a zone by its name or the space between its icons, also to another monitor. Drag an edge to resize it.
 - Click a zone's name for its options: what it shows, the order, and so on.
@@ -46,26 +46,28 @@ By name, hours, last used, or custom. Icons go down each column, like Windows do
   - **Lock to this square**: it goes back if something moves it, and zones go around it.
   - **Category**: change what kind of app it is.
   - **Move to** or **Show in** a zone, or **Keep out of zones**.
-  - **Remove shortcut**. Your own shortcuts go to the Recycle Bin. GameShelf never removes files or folders.
+  - **Remove shortcut**. Your own shortcuts go to the Recycle Bin. IconReef never removes files or folders.
 
-You can also move, delete and add icons on the desktop itself while GameShelf runs, and the zones follow.
+You can also move, delete and add icons on the desktop itself while IconReef runs, and the zones follow.
 
 ## Settings
 
 Under **Settings** in the bar, or in the tray menu:
 
 - **Wrap around icons**: zones go around loose icons, such as the Recycle Bin. Otherwise they push them aside.
-- **Start with Windows**: recommended. Windows sometimes rearranges the desktop when you sign in, and GameShelf then puts it back. This can take a minute or two.
-- **Check for updates automatically**: asks GitHub twice a day whether there's a new version. That's the only time GameShelf goes online.
-- **Restore original desktop**: removes the zones and the shortcuts GameShelf made, and puts your icons back where they were.
+- **Start with Windows**: recommended. Windows sometimes rearranges the desktop when you sign in, and IconReef then puts it back. This can take a minute or two.
+- **Check for updates automatically**: asks GitHub twice a day whether there's a new version. That's the only time IconReef goes online.
+- **Restore original desktop**: removes the zones and the shortcuts IconReef made, and puts your icons back where they were.
+- **Copy details for a bug report**: copies your versions of IconReef and Windows, your screens and the last error, so you can paste them into a message. Your user name is left out.
 
 ## Good to know
 
 - Zones are only visible while editing.
 - Zones don't work together with "Auto arrange icons", so **Apply** turns that off.
 - Each combination of monitors, resolutions and scales has its own arrangement. Zones on a monitor you unplug move to the main screen, and go back when you plug it in again.
+- If you move the taskbar to another side, zones and icons move along with it.
 - Apps are sorted by what Steam, Epic, the Microsoft Store and Windows say about them, their name, and their folder. What it can't place goes in **Other apps**.
 - Hours outside Steam come from Windows and can be incomplete.
 - Dynamic Steam collections that filter by friends, language, subscription or private games are shown without that filter.
-- GameShelf only reads Steam's files. It needs no login and sends no data about you or your PC.
-- Settings and `errors.log` are in `%USERPROFILE%\.gameshelf`.
+- IconReef only reads Steam's files. It needs no login and sends no data about you or your PC.
+- Settings and `errors.log` are in `%USERPROFILE%\.iconreef`.
