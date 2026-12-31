@@ -26,6 +26,8 @@ Your zones stay as they are.
 
 Start GameShelf, or double-click its tray icon. The desktop doesn't change until you choose **Apply**.
 
+- **Sort all apps** makes a zone for each category. If they don't all fit, make your desktop icons smaller: hold Ctrl and scroll on
+  the desktop. The same zones then hold more.
 - **Sort** lists your apps by category and your Steam collections. Tick what should have a zone.
 - Or drag across empty squares to draw a zone. Drawn around icons, it starts with those.
 - Drag a zone by its name or the space between its icons, also to another monitor. Drag an edge to resize it.
