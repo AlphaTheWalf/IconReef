@@ -22,6 +22,6 @@ Everything else is in the [guide](GUIDE.md), and the [update notes](CHANGELOG.md
 
 IconReef is still new, so tell me if something looks wrong on your PC. [Open an issue](https://github.com/AlphaTheWalf/IconReef/issues/new/choose), or contact me (**AlphaTheWalf**) in Discord or [by email](mailto:AlphaTheWalf@gmail.com).
 
-It's free. If you like it, you can [tip me on Ko-fi](https://ko-fi.com/alphathewalf).
+It's free. If you like it, you can [leave me a tip](https://alphathewalf-shop.fourthwall.com/).
 
 IconReef is not affiliated with Valve or Steam.
