@@ -2,6 +2,10 @@
 
 [Back to the start](README.md)
 
+## 0.10.1 (January 1, 2027)
+
+- The tip link in **Settings** goes to my new tip page.
+
 ## 0.10.0 (December 31, 2026)
 
 GameShelf is now called IconReef, and it has a new icon. If you had GameShelf, your zones and settings come along when you update.
