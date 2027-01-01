@@ -2,6 +2,10 @@
 
 [Back to the start](README.md)
 
+## 0.10.2 (January 1, 2027)
+
+- The tip link is now marked as coming from IconReef, so I can see where tips come from. Nothing else changed.
+
 ## 0.10.1 (January 1, 2027)
 
 - The tip link in **Settings** goes to my new tip page.
